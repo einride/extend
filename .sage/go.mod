@@ -1,5 +1,5 @@
 module sage
 
-go 1.26.10
+go 1.26.12
 
-require go.einride.tech/sage v0.451.0
+require go.einride.tech/sage v0.477.0
